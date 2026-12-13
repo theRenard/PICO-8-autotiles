@@ -1,6 +1,23 @@
 {
   "version": 1,
-  "lastCommit": null,
-  "generatedAt": null,
-  "entries": {}
+  "lastCommit": "a4b61eee51246adc303535c1041f889cc0c89adc",
+  "generatedAt": "2026-12-13T22:21:24Z",
+  "entries": {
+    "entries/2024-11-maze-generator-becomes-autotiler.md": {
+      "sha": "f87057eb5b9123ebcad83c911efa5b3d0629821a4ba443a28c36bc7b1c8d5b41",
+      "locked": false
+    },
+    "entries/2024-12-crosswalks-and-caves.md": {
+      "sha": "bc5109dbd272714dc46657f0021826137ce14a0401299fa01bd99ad2842d91c0",
+      "locked": false
+    },
+    "entries/2024-12-one-pixel-map-three-worlds.md": {
+      "sha": "3088c2092d19dc9e290d472a128586e8ebbcafa18bb1c63abb622f3494aca905",
+      "locked": false
+    },
+    "entries/2025-09-stop-means-stop.md": {
+      "sha": "d63ff714acef7df905c0e2003b91627074485f12c1e68cef3ef8886b4b6e5de9",
+      "locked": false
+    }
+  }
 }
