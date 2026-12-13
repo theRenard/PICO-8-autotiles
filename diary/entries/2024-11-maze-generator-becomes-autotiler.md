@@ -3,7 +3,7 @@ title: "A maze generator walks into an autotiler"
 date: 2024-11-27
 summary: "The project starts life as a dungeon generator, and quickly gets gutted to become a rule engine that picks sprites from neighbours."
 tags: ["project", "pico-8", "lua"]
-status: "draft"
+status: "published"
 period:
   from: 2024-11-20
   to: 2024-11-27

@@ -3,7 +3,7 @@ title: "Crosswalks, and other crimes against tiles"
 date: 2024-12-05
 summary: "Streets with multi-tile crosswalks force the engine to learn about blocks and offsets, then the same rules grow into a city and a cave."
 tags: ["project", "pico-8", "lua"]
-status: "draft"
+status: "published"
 period:
   from: 2024-11-30
   to: 2024-12-05

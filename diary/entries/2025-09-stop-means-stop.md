@@ -3,7 +3,7 @@ title: "Stop means stop (except when it doesn't)"
 date: 2025-09-08
 summary: "I flip the meaning of the stop flag, teach the matcher about the edge of the world, and shrink everything into one tidy function."
 tags: ["project", "pico-8", "lua", "refactor"]
-status: "draft"
+status: "published"
 period:
   from: 2024-12-22
   to: 2025-09-08

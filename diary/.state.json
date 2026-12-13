@@ -4,20 +4,16 @@
   "generatedAt": "2026-12-13T22:21:24Z",
   "entries": {
     "entries/2024-11-maze-generator-becomes-autotiler.md": {
-      "sha": "f87057eb5b9123ebcad83c911efa5b3d0629821a4ba443a28c36bc7b1c8d5b41",
-      "locked": false
+      "sha256": "73d30e95a80cfc02401634af3ba9dcea82f2dbd4af60046a349a13cbf657c94a"
     },
     "entries/2024-12-crosswalks-and-caves.md": {
-      "sha": "4c3716d7fc18311ecc57bbd848201d0c2da19f31de656300a4502008007d8732",
-      "locked": false
+      "sha256": "db06d1b6bfe6f1eb402fd7f920c8cf7a2a0642b81c416741135853e733ea90f4"
     },
     "entries/2024-12-one-pixel-map-three-worlds.md": {
-      "sha": "5a0254964a24ff49fc3ab52fb0e7158bb6894a8d8afcb8a17e7280d0b5115a1e",
-      "locked": false
+      "sha256": "d7157fb0f3365b3ff0c3e67c16f07cc11d080e3de2eaa0289b368690d24c6c65"
     },
     "entries/2025-09-stop-means-stop.md": {
-      "sha": "456c85b93e064e4006863f7668a9ad1b2b7eb579e5470b7c4a71a7765d5a3748",
-      "locked": false
+      "sha256": "6a18ac65be8d11e792a3422364933158229d3f3b0984d65238cf9b60faa2f883"
     }
   }
 }

@@ -3,7 +3,7 @@ title: "One pixel map, three worlds"
 date: 2024-12-16
 summary: "A dungeon joins the cave and the city, rules get grouped, the README is written and the code gets tidied into something I can explain."
 tags: ["project", "pico-8", "lua", "docs"]
-status: "draft"
+status: "published"
 period:
   from: 2024-12-06
   to: 2024-12-16
