@@ -13,6 +13,7 @@ commits:
   count: 11
 reconstructed: true
 generated: true
+cover: "assets/autotiles-cave-and-city-demo.gif"
 ---
 
 This chapter is mostly me arguing with a boolean.
@@ -52,3 +53,5 @@ function make_map(rules, level)
 The last two changes were small: fixing how PICO-8 is capitalised in the README (I cannot argue with that one), and one more pass over names in the main file. It looks finished-ish. I would not bet on it, though; I said that before.
 
 The result is a tiny, declarative autotiler that I can point at a pixel map and a rule file.
+
+![The autotiler at work, cycling through the cave and the city. Tiles by Adam Saltsman and Kenney.](assets/autotiles-cave-and-city-demo.gif)

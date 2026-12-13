@@ -40,6 +40,12 @@ local size = ({[1] = 1, [9] = 3, [25] = 5})[#rule.pattern] or 1
 
 Then I added a few image files to the project: the Aseprite source and an exported PNG of the dungeon map, plus a set of screenshots for the README. The map itself is just this: two flat colours in a picture, grey for one layer, light grey for another. It is not much to look at, and that is exactly the point, because the tiles are all decided by the rules.
 
+![The PICO-8 sprite editor with the map bitmap open, grey and white tiles, and a row of tile sprites below.](assets/pico8-editor-map-flags.png)
+
+![The same level with every tile placed by the rules: solid brick walls.](assets/all-blocks.png)
+
+![And again with random tiles allowed: the same layout, but with scattered bricks and gaps instead of clean walls.](assets/random-tiles.png)
+
 ![The level as a flat two-colour bitmap, before any rule touches it](assets/flat-map-bitmap-of-the-level.png)
 
 The README got written in a few passes, which my saves call "Update README" three times in a row. I explained `sprites`, `pattern`, `chance` and `block`, and I put a warning that rule order matters, because I had already been bitten by it myself.

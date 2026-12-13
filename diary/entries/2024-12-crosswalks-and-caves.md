@@ -13,6 +13,7 @@ commits:
   count: 11
 reconstructed: true
 generated: true
+cover: "assets/crosswalk-blocks-between-rooms.png"
 ---
 
 With platforms working, I got ambitious and decided to draw streets. A street is easy: street tiles, sidewalk tiles, a corner here and there. A crosswalk is where the fun stops, because a crosswalk is three tiles tall and my engine could only place one sprite at a time.
@@ -40,6 +41,8 @@ So I invented the `block`: instead of a single sprite, a rule can paint a small 
 ```
 
 It drew the block centred on the tile, which turned out to be the wrong place, so the very next change added `offsetX` and `offsetY`. After that I fiddled with the crosswalk patterns and the `chance` values for a while, as you do when your streets look like a zebra with a rash.
+
+![The generated level with the 3-tile blocks painted between the rooms.](assets/crosswalk-blocks-between-rooms.png)
 
 ```lua
 local offX = rule.offsetX or 0
